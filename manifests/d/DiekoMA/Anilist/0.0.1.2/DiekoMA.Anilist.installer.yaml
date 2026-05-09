@@ -1,0 +1,10 @@
+PackageIdentifier: DiekoMA.Anilist
+PackageVersion: 0.0.1.2
+InstallerType: msix
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/DiekoMA/AnilistExt/releases/download/v0.0.1.2/AnilistExt-v0.0.1.2.zip
+  InstallerSha256: 8727EF5B54F11E6C83641EC668DDEEE8E566C97A0A9F25E4111F5E1370D073A3
+  SignatureSha256: A962C2E278DAA2C09EB5A89B4FC4B1767C432E7848EFADDC1698F8A0AF643A86
+ManifestType: installer
+ManifestVersion: 1.12.0
